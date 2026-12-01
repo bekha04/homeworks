@@ -1,0 +1,120 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    padding: 16px;
+    font-family: "Barlow", Arial, sans-serif;
+    background-color: #edf2f8;
+}
+
+.container {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    grid-template-rows: repeat(2, minmax(376px, auto));
+    gap: 26px;
+    width: 100%;
+    max-width: 1242px;
+}
+
+.card {
+    position: relative;
+    z-index: 1;
+    padding: 16px 12px 20px 34px;
+    border-radius: 14px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.12);
+    color: #ffffff;
+}
+
+.card header {
+    display: flex;
+    align-items: center;
+    gap: 17px;
+    margin-bottom: 38px;
+}
+
+.avatar {
+    width: 40px;
+    height: 40px;
+}
+
+h4 {
+    font-size: 15px;
+    font-weight: 500;
+}
+
+span {
+    font-size: 14px;
+    opacity: 0.5;
+}
+
+h2 {
+    margin-bottom: 20px;
+    font-size: 22px;
+    font-weight: 600;
+    line-height: 36px;
+}
+
+p {
+    font-size: 15px;
+    line-height: 24.4px;
+    opacity: 0.55;
+}
+
+.daniel {
+    grid-column: 1 / 3;
+    background-color: #733fc8;
+}
+
+.quote {
+    position: absolute;
+    top: 0;
+    right: 8px;
+    z-index: -1;
+    width: 124px;
+}
+
+.jonathan {
+    background-color: #49556b;
+}
+
+.kira {
+    grid-column: 4;
+    grid-row: 1 / 3;
+}
+
+.jeanette {
+    grid-column: 1;
+}
+
+.patrick {
+    grid-column: 2 / 4;
+    background-color: #19202d;
+}
+
+.kira, .jeanette {
+    background-color: #ffffff;
+    color: #4b5258;
+}
+
+.kira p, .jeanette p {
+    opacity: 0.75;
+}
+
+@media (max-width: 900px) {
+    .container {
+        grid-template-columns: 1fr;
+        grid-template-rows: none;
+    }
+
+    .daniel, .jonathan, .kira, .jeanette, .patrick {
+        grid-column: 1;
+        grid-row: auto;
+    }
+}
